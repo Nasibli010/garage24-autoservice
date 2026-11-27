@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101214">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <meta name="description" content="Автосервис GARAGE 24 — диагностика, ремонт и обслуживание автомобилей.">
+  <title>GARAGE 24 — Автосервис</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="topline">
+    <div class="container topline-inner">
+      <span>Пн–Сб: 09:00–20:00 <i>•</i> Вс: 10:00–16:00</span>
+      <span class="topline-right">Баку, Азербайджан <i>•</i> Работаем по записи</span>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="#home" aria-label="GARAGE 24 — главная">
+        <span class="brand-mark">G<span>24</span></span>
+        <span class="brand-name">GARAGE <b>24</b><small>АВТОСЕРВИС</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="navLinks">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#services">Услуги</a>
+        <a href="#about">О сервисе</a>
+        <a href="#process">Как работаем</a>
+        <a href="#reviews">Отзывы</a>
+      </nav>
+      <a class="nav-phone" href="tel:+994501234567">+994 50 123 45 67</a>
+      <a class="button button-small" href="#booking">Записаться <span>↗</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-glow"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> СЕРВИС, КОТОРОМУ ДОВЕРЯЮТ</div>
+          <h1>Твой автомобиль.<br><em>Наша забота.</em></h1>
+          <p class="hero-text">Профессиональная диагностика, ремонт и обслуживание. Честно объясняем, качественно делаем, отвечаем за результат.</p>
+          <div class="hero-actions">
+            <a class="button" href="#booking">Записаться на сервис <span>↗</span></a>
+            <a class="text-link" href="#services">Посмотреть услуги <span>↓</span></a>
+          </div>
+          <div class="hero-proof">
+            <div class="proof-check">✓</div>
+            <div><strong>Сначала диагностика</strong><small>Никаких работ без согласования</small></div>
+            <div class="proof-divider"></div>
+            <div><strong>Понятная стоимость</strong><small>Обсуждаем до ремонта</small></div>
+          </div>
+        </div>
+        <div class="hero-visual" role="img" aria-label="Автомобиль в современной автомастерской">
+          <div class="hero-image"></div>
+          <div class="image-shade"></div>
+          <div class="hero-tag"><span class="tag-icon">✦</span><span><b>Точная диагностика</b><small>Перед каждым ремонтом</small></span></div>
+          <div class="hero-number"><strong>01</strong><span>КАЧЕСТВО<br>В ДЕТАЛЯХ</span></div>
+        </div>
+      </div>
+      <div class="container hero-bottom">
+        <span>01 / 04 — АВТОСЕРВИС ПОЛНОГО ЦИКЛА</span>
+        <span class="scroll-hint">ЛИСТАЙТЕ НИЖЕ <b>↓</b></span>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div class="container stats-grid">
+        <div><strong>01</strong><small>диагностика перед ремонтом</small></div>
+        <div><strong>02</strong><small>согласование стоимости заранее</small></div>
+        <div><strong>03</strong><small>контроль выполненных работ</small></div>
+        <div><strong>04</strong><small>понятное общение с клиентом</small></div>
+      </div>
+    </section>
+
+    <section class="section services-section" id="services">
+      <div class="container">
+        <div class="section-heading">
+          <div><div class="eyebrow dark-eyebrow">ЧТО МЫ ДЕЛАЕМ</div><h2>Всё для твоего<br><em>автомобиля.</em></h2></div>
+          <p>От планового ТО до сложного ремонта — подберём решение под состояние и задачи твоего автомобиля.</p>
+        </div>
+        <div class="services-grid">
+          <article class="service-card service-featured">
+            <div class="service-icon">⌕</div><span class="service-index">01</span>
+            <h3>Компьютерная<br>диагностика</h3><p>Проверка электронных систем и поиск неисправностей.</p><a href="#booking">Подробнее <b>↗</b></a>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">⚙</div><span class="service-index">02</span>
+            <h3>Ремонт двигателя</h3><p>Диагностика, обслуживание и ремонт двигателя.</p><a href="#booking">Подробнее <b>↗</b></a>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">◉</div><span class="service-index">03</span>
+            <h3>Тормозная система</h3><p>Колодки, диски, суппорты и проверка тормозов.</p><a href="#booking">Подробнее <b>↗</b></a>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">⌁</div><span class="service-index">04</span>
+            <h3>Подвеска и ходовая</h3><p>Поиск стуков, проверка и ремонт ходовой части.</p><a href="#booking">Подробнее <b>↗</b></a>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">◌</div><span class="service-index">05</span>
+            <h3>Замена масла и ТО</h3><p>Регламентное обслуживание и технические жидкости.</p><a href="#booking">Подробнее <b>↗</b></a>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">✳</div><span class="service-index">06</span>
+            <h3>Электрика</h3><p>Проверка проводки, аккумулятора и электрооборудования.</p><a href="#booking">Подробнее <b>↗</b></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-photo">
+          <div class="about-photo-inner"></div>
+          <div class="experience-stamp"><strong>G24</strong><span>КАЧЕСТВО<br>В ДЕТАЛЯХ</span></div>
+        </div>
+        <div class="about-copy">
+          <div class="eyebrow">ПОЧЕМУ GARAGE 24</div>
+          <h2>Ремонтируем<br>с <em>умом и заботой.</em></h2>
+          <p>Мы считаем, что хороший автосервис начинается с честного разговора. Сначала проверяем автомобиль, объясняем проблему и согласовываем стоимость — и только потом приступаем к работе.</p>
+          <ul class="check-list">
+            <li><span>✓</span> Согласовываем работы до начала ремонта</li>
+            <li><span>✓</span> Объясняем всё понятным языком</li>
+            <li><span>✓</span> Используем проверенные запчасти</li>
+            <li><span>✓</span> Проверяем результат перед выдачей авто</li>
+          </ul>
+          <a class="button" href="#booking">Обсудить проблему <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section process-section" id="process">
+      <div class="container">
+        <div class="section-heading">
+          <div><div class="eyebrow dark-eyebrow">ПРОСТО И ПРОЗРАЧНО</div><h2>От заявки<br><em>до результата.</em></h2></div>
+          <p>Никаких неожиданных работ. Ты знаешь, что происходит с автомобилем на каждом этапе.</p>
+        </div>
+        <div class="process-grid">
+          <div class="process-step"><span>01</span><div class="process-line"></div><h3>Оставляешь заявку</h3><p>Расскажи, что случилось и какая у тебя машина.</p></div>
+          <div class="process-step"><span>02</span><div class="process-line"></div><h3>Проводим осмотр</h3><p>Находим причину и объясняем варианты решения.</p></div>
+          <div class="process-step"><span>03</span><div class="process-line"></div><h3>Согласовываем цену</h3><p>Обсуждаем стоимость и сроки до начала работ.</p></div>
+          <div class="process-step"><span>04</span><div class="process-line"></div><h3>Ты забираешь авто</h3><p>Проверяем результат и передаём автомобиль.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="review-section" id="reviews">
+      <div class="container review-grid">
+        <div><div class="eyebrow">МНЕНИЕ КЛИЕНТОВ</div><h2>Нас рекомендуют<br><em>друзьям.</em></h2><p class="review-intro">Для нас лучшая оценка — когда водитель возвращается и советует нас близким.</p></div>
+        <div class="review-card"><div class="stars">GARAGE 24 / ПРИНЦИП</div><blockquote>«Сначала разобраться в проблеме. Потом согласовать решение. И только после этого ремонтировать.»</blockquote><div class="review-author"><div class="author-avatar">G</div><div><b>Честный подход</b><small>К каждому автомобилю</small></div><span>01 / 01</span></div></div>
+      </div>
+    </section>
+
+    <section class="booking-section" id="booking">
+      <div class="container booking-grid">
+        <div class="booking-copy"><div class="eyebrow">МЫ НА СВЯЗИ</div><h2>Пора вернуть<br>авто <em>в форму.</em></h2><p>Оставь заявку — мы свяжемся с тобой, уточним детали и подберём удобное время.</p>
+          <div class="contact-line"><span>ТЕЛЕФОН</span><b>Добавьте номер автосервиса</b></div>
+          <div class="contact-line"><span>АДРЕС</span><b>Баку, Азербайджан</b></div>
+          <div class="contact-line"><span>ГРАФИК</span><b>Пн–Сб, 09:00–20:00</b></div>
+        </div>
+        <form class="booking-form" id="bookingForm" novalidate>
+          <div class="form-title"><b>Запись на сервис</b><span>ПОЛЯ СО ЗВЁЗДОЧКОЙ ОБЯЗАТЕЛЬНЫ</span></div>
+          <label for="customerName">Твоё имя <span class="required-mark">*</span><input id="customerName" type="text" name="name" autocomplete="name" placeholder="Например, Али" required minlength="2" maxlength="60"><small class="field-error" id="nameError"></small></label>
+          <label for="customerPhone">Номер телефона <span class="required-mark">*</span><input id="customerPhone" type="tel" name="phone" inputmode="tel" autocomplete="tel" placeholder="+994 50 000 00 00" maxlength="24" required><small class="field-error" id="phoneError"></small></label>
+          <label for="carModel">Марка и модель автомобиля <span class="required-mark">*</span><input id="carModel" type="text" name="car" placeholder="Например, Toyota Camry" minlength="2" maxlength="80" required><small class="field-error" id="carError"></small></label>
+          <label for="serviceType">Что нужно сделать? <span class="required-mark">*</span><select id="serviceType" name="service" required><option value="">Выбери услугу</option><option>Компьютерная диагностика</option><option>Ремонт двигателя</option><option>Тормозная система</option><option>Подвеска и ходовая</option><option>Замена масла и ТО</option><option>Автоэлектрика</option><option>Другое</option></select><small class="field-error" id="serviceError"></small></label>
+          <label for="customerMessage">Комментарий <span class="optional-mark">необязательно</span><textarea id="customerMessage" name="message" rows="3" maxlength="500" placeholder="Коротко опиши проблему"></textarea></label>
+          <button class="button form-submit" type="submit">Подготовить заявку <span>↗</span></button>
+          <p class="form-note">Демонстрационная версия: заявка не отправляется автоматически. Можно скопировать текст или подключить WhatsApp в настройках проекта.</p>
+          <div class="form-result" id="formResult" role="status" aria-live="polite" hidden></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner"><a class="brand" href="#home"><span class="brand-mark">G<span>24</span></span><span class="brand-name">GARAGE <b>24</b><small>АВТОСЕРВИС</small></span></a><span>© <span id="currentYear">2026</span> GARAGE 24. Демонстрационный проект.</span><a href="#home">Наверх ↑</a></div>
+  </footer>
+</body>
+</html>
